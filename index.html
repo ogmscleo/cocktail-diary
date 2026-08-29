@@ -1298,7 +1298,7 @@ function QuickCheckin({ bars, onDone, onClose, userCity = "Toronto" }) {
                     nearbyBars.slice(0, 4).map(bar => React.createElement(BarOption, { key: bar.id, bar: bar }))))))))));
 }
 /* ─── ROOT ─── */
-export default function App() {
+function App() {
     const [onboarded, setOnboarded] = useState(false);
     const [userCity, setUserCity] = useState("Toronto");
     const [userTastes, setUserTastes] = useState([]);
