@@ -70,12 +70,12 @@ const ALL_BARS = [
     { id: 4, name: "El Rey", area: "Kensington", dist: "1.4 km", visited: false, saved: false, topDrink: null, myRating: null, tags: ["Mezcal", "Natural Wine"], naRank: null, worldRank: null, lat: 43.6551, lng: -79.4091 },
     { id: 5, name: "Pimm's Bar", area: "Distillery", dist: "2.1 km", visited: true, saved: true, topDrink: "Yuzu Sour", myRating: 4, tags: ["Rooftop", "Classic"], naRank: null, worldRank: null, lat: 43.6504, lng: -79.3591 },
     { id: 6, name: "Kōst Bar", area: "Yorkville", dist: "3.0 km", visited: false, saved: true, topDrink: null, myRating: null, tags: ["Hotel Bar", "Upscale"], naRank: null, worldRank: null, lat: 43.6709, lng: -79.3878 },
-    { id: 7, name: "Bar Pompette", area: "Little Italy", dist: "0.4 km", visited: false, saved: false, topDrink: "Cornichon Martini", myRating: null, tags: ["French", "Seasonal"], naRank: 7, worldRank: 55, rankLabel: "#55 · 2025  ·  #7 · NA 2025", lat: 43.6553, lng: -79.4196 },
+    { id: 7, name: "Bar Pompette", area: "Little Italy", dist: "0.4 km", visited: false, saved: false, topDrink: "Cornichon Martini", myRating: null, tags: ["French", "Seasonal"], naRank: 7, worldRank: 55, rankLabel: "World #55 (2025)  ·  NA #7 (2025)", lat: 43.6553, lng: -79.4196 },
     { id: 8, name: "Library Bar", area: "Downtown", dist: "2.8 km", visited: false, saved: false, topDrink: "Birdbath Martini", myRating: null, tags: ["Hotel Bar", "Classic"], naRank: 19, worldRank: null, rankLabel: "", lat: 43.6476, lng: -79.3825 },
     { id: 9, name: "Mother", area: "Parkdale", dist: "3.2 km", visited: false, saved: false, topDrink: "House Daiquiri", myRating: null, tags: ["Neighbourhood", "Casual"], naRank: 22, worldRank: null, rankLabel: "", lat: 43.6482, lng: -79.4431, city: "Toronto" },
     // New York — saved bars
     { id: 20, name: "Double Chicken Please", area: "Lower East Side", dist: "—", visited: true, saved: true, topDrink: "Fried Chicken Colada", myRating: 5, tags: ["Creative", "Cocktails"], naRank: null, worldRank: 41, rankLabel: "", lat: 40.7178, lng: -73.9896, city: "New York" },
-    { id: 21, name: "Superbueno", area: "East Village", dist: "—", visited: false, saved: true, topDrink: "Chilhuacle Sour", myRating: null, tags: ["Latin", "Cocktails"], naRank: 2, worldRank: 12, rankLabel: "#12 · 2025 (World)  ·  #2 · 2025 (NA)", lat: 40.7265, lng: -73.9808, city: "New York" },
+    { id: 21, name: "Superbueno", area: "East Village", dist: "—", visited: false, saved: true, topDrink: "Chilhuacle Sour", myRating: null, tags: ["Latin", "Cocktails"], naRank: 2, worldRank: 12, rankLabel: "World #12 (2025)  ·  NA #2 (2025)", lat: 40.7265, lng: -73.9808, city: "New York" },
     { id: 22, name: "Overstory", area: "Financial Dist", dist: "—", visited: false, saved: true, topDrink: "Rooftop Martini", myRating: null, tags: ["Rooftop", "Upscale"], naRank: 6, worldRank: null, rankLabel: "", lat: 40.7074, lng: -74.0085, city: "New York" },
 ];
 const RANKED_BARS = [
@@ -446,10 +446,10 @@ const CITY_DATA = {
     /* ── Canada ── */
     "Toronto": [
         { id: 1, name: "Bar Raval", area: "Little Italy", tags: ["Speakeasy", "Cocktails"], checkins: 341, trending: "Hot", topDrink: "Smoked Negroni", heat: 5, happyHour: null, rankLabel: null, lat: 43.6547, lng: -79.4193 },
-        { id: 7, name: "Bar Pompette", area: "Little Italy", tags: ["French", "Seasonal"], checkins: 298, trending: "Ranked", topDrink: "Cornichon Martini", heat: 5, happyHour: null, rankLabel: "#55 · 2025  ·  #70 · 2024  ·  Best Bar in Canada 2024–25", lat: 43.6553, lng: -79.4196 },
-        { id: 3, name: "Civil Liberties", area: "Annex", tags: ["Speakeasy", "No menu"], checkins: 198, trending: "Ranked", topDrink: "Bespoke cocktail", heat: 4, happyHour: null, rankLabel: "#15 · 2025  ·  #21 · 2024", lat: 43.6621, lng: -79.4269 },
-        { id: 8, name: "Library Bar", area: "Downtown", tags: ["Hotel Bar", "Classic"], checkins: 134, trending: "Ranked", topDrink: "Birdbath Martini", heat: 3, happyHour: null, rankLabel: "#19 · 2024", lat: 43.6476, lng: -79.3825 },
-        { id: 9, name: "Mother", area: "Parkdale", tags: ["Neighbourhood", "Casual"], checkins: 98, trending: "Ranked", topDrink: "House Daiquiri", heat: 3, happyHour: null, rankLabel: "#22 · 2024", lat: 43.6482, lng: -79.4431 },
+        { id: 7, name: "Bar Pompette", area: "Little Italy", tags: ["French", "Seasonal"], checkins: 298, trending: "Ranked", topDrink: "Cornichon Martini", heat: 5, happyHour: null, rankLabel: "World #55 (2025)  ·  World #70 (2024)  ·  Best Bar in Canada 2024–25", lat: 43.6553, lng: -79.4196 },
+        { id: 3, name: "Civil Liberties", area: "Annex", tags: ["Speakeasy", "No menu"], checkins: 198, trending: "Ranked", topDrink: "Bespoke cocktail", heat: 4, happyHour: null, rankLabel: "World #15 (2025)  ·  World #21 (2024)", lat: 43.6621, lng: -79.4269 },
+        { id: 8, name: "Library Bar", area: "Downtown", tags: ["Hotel Bar", "Classic"], checkins: 134, trending: "Ranked", topDrink: "Birdbath Martini", heat: 3, happyHour: null, rankLabel: "World #19 (2024)", lat: 43.6476, lng: -79.3825 },
+        { id: 9, name: "Mother", area: "Parkdale", tags: ["Neighbourhood", "Casual"], checkins: 98, trending: "Ranked", topDrink: "House Daiquiri", heat: 3, happyHour: null, rankLabel: "World #22 (2024)", lat: 43.6482, lng: -79.4431 },
         { id: 2, name: "Labora", area: "King West", tags: ["Wine Bar", "Cocktails"], checkins: 156, trending: "Hot", topDrink: "Lavender Gimlet", heat: 3, happyHour: "Mon–Fri 5–7pm · $10 cocktails", rankLabel: null, lat: 43.6445, lng: -79.4049 },
         { id: 10, name: "Rosalinda", area: "Financial Dist", tags: ["Plant-based", "Mezcal"], checkins: 234, trending: "Rising", topDrink: "Spicy Mezcal Marg", heat: 4, happyHour: "Wed–Fri 5–7pm · $12 cocktails", rankLabel: null, lat: 43.6498, lng: -79.3821 },
         { id: 11, name: "Pretty Ugly", area: "Kensington", tags: ["Dive Bar", "Natural Wine"], checkins: 210, trending: "New", topDrink: "Natural Wine Negroni", heat: 4, happyHour: "Daily 5–8pm · $9 drinks", rankLabel: null, lat: 43.6543, lng: -79.4022 },
@@ -457,17 +457,17 @@ const CITY_DATA = {
         { id: 5, name: "Pimm's Bar", area: "Distillery", tags: ["Rooftop", "Classic"], checkins: 132, trending: "Steady", topDrink: "Yuzu Sour", heat: 2, happyHour: "Fri–Sun 5–7pm · $10 cocktails", rankLabel: null, lat: 43.6504, lng: -79.3591 },
     ],
     "Montreal": [
-        { id: 101, name: "Cloakroom Bar", area: "Downtown", tags: ["Intimate", "World class"], checkins: 312, trending: "Ranked", topDrink: "Seasonal menu", heat: 5, happyHour: null, rankLabel: "Canada #2 (2025) · Canada #3 (2024)", lat: 45.5017, lng: -73.5673 },
-        { id: 102, name: "Atwater Cocktail Club", area: "St-Henri", tags: ["Cocktails", "Craft"], checkins: 265, trending: "Ranked", topDrink: "House Old Fashioned", heat: 4, happyHour: "Tue–Fri 5–7pm · $10 cocktails", rankLabel: "NA #36 (2025) · Canada #4 (2024)", lat: 45.4741, lng: -73.5796 },
-        { id: 103, name: "Coldroom", area: "Old Montreal", tags: ["Speakeasy", "Hidden"], checkins: 234, trending: "Ranked", topDrink: "Bespoke cocktail", heat: 4, happyHour: null, rankLabel: "Canada #12 (2024) · Canada #19 (2025)", lat: 45.5068, lng: -73.5544 },
+        { id: 101, name: "Cloakroom Bar", area: "Downtown", tags: ["Intimate", "World class"], checkins: 312, trending: "Ranked", topDrink: "Seasonal menu", heat: 5, happyHour: null, rankLabel: "Canada #2 (2025)  ·  Canada #3 (2024)", lat: 45.5017, lng: -73.5673 },
+        { id: 102, name: "Atwater Cocktail Club", area: "St-Henri", tags: ["Cocktails", "Craft"], checkins: 265, trending: "Ranked", topDrink: "House Old Fashioned", heat: 4, happyHour: "Tue–Fri 5–7pm · $10 cocktails", rankLabel: "NA #36 (2025)  ·  Canada #4 (2024)", lat: 45.4741, lng: -73.5796 },
+        { id: 103, name: "Coldroom", area: "Old Montreal", tags: ["Speakeasy", "Hidden"], checkins: 234, trending: "Ranked", topDrink: "Bespoke cocktail", heat: 4, happyHour: null, rankLabel: "Canada #12 (2024)  ·  Canada #19 (2025)", lat: 45.5068, lng: -73.5544 },
         { id: 104, name: "Bar Le Mal Nécessaire", area: "Chinatown", tags: ["Tiki", "Fun"], checkins: 198, trending: "Hot", topDrink: "Tropical Punch", heat: 4, happyHour: "Daily 5–8pm · $8 drinks", rankLabel: null, lat: 45.5088, lng: -73.5617 },
         { id: 105, name: "Le Majestique", area: "Mile End", tags: ["French", "Brasserie"], checkins: 165, trending: "Steady", topDrink: "French 75", heat: 3, happyHour: "Mon–Fri 4–6pm · $9 drinks", rankLabel: "Canada #35 (2024)", lat: 45.5231, lng: -73.5980 },
         { id: 106, name: "Bar Henrietta", area: "Outremont", tags: ["Natural Wine", "Cozy"], checkins: 143, trending: "Rising", topDrink: "Natural Wine Cocktail", heat: 3, happyHour: "Tue–Sat 5–7pm", rankLabel: "Canada #38 (2024)", lat: 45.5217, lng: -73.6035 },
     ],
     "Vancouver": [
-        { id: 110, name: "The Keefer Bar", area: "Chinatown", tags: ["Creative", "World Class"], checkins: 312, trending: "Ranked", topDrink: "Keefer Sling", heat: 5, happyHour: null, rankLabel: "NA #28 (2025) · Canada #4 (2024) · Canada #8 (2025)", lat: 49.2793, lng: -123.1017 },
-        { id: 111, name: "Botanist Bar", area: "Downtown", tags: ["Hotel", "Botanical"], checkins: 276, trending: "Ranked", topDrink: "Foraged Sour", heat: 5, happyHour: "Daily 4–6pm · $12 cocktails", rankLabel: "NA #26 (2025) · Canada #21 (2024)", lat: 49.2849, lng: -123.1208 },
-        { id: 112, name: "Bagheera", area: "Mount Pleasant", tags: ["New", "Creative"], checkins: 243, trending: "Ranked", topDrink: "Seasonal menu", heat: 4, happyHour: null, rankLabel: "Canada #20 (2024) · Best New Bar 2024", lat: 49.2606, lng: -123.1014 },
+        { id: 110, name: "The Keefer Bar", area: "Chinatown", tags: ["Creative", "World Class"], checkins: 312, trending: "Ranked", topDrink: "Keefer Sling", heat: 5, happyHour: null, rankLabel: "NA #28 (2025)  ·  Canada #4 (2024)  ·  Canada #8 (2025)", lat: 49.2793, lng: -123.1017 },
+        { id: 111, name: "Botanist Bar", area: "Downtown", tags: ["Hotel", "Botanical"], checkins: 276, trending: "Ranked", topDrink: "Foraged Sour", heat: 5, happyHour: "Daily 4–6pm · $12 cocktails", rankLabel: "NA #26 (2025)  ·  Canada #21 (2024)", lat: 49.2849, lng: -123.1208 },
+        { id: 112, name: "Bagheera", area: "Mount Pleasant", tags: ["New", "Creative"], checkins: 243, trending: "Ranked", topDrink: "Seasonal menu", heat: 4, happyHour: null, rankLabel: "Canada #20 (2024)  ·  Best New Bar 2024", lat: 49.2606, lng: -123.1014 },
         { id: 113, name: "Laowai", area: "Chinatown", tags: ["Chinese", "Natural wine"], checkins: 198, trending: "Ranked", topDrink: "Chinese Spirit Cocktail", heat: 4, happyHour: "Tue–Fri 5–7pm", rankLabel: "Canada #17 (2024)", lat: 49.2795, lng: -123.1023 },
         { id: 114, name: "Automatic", area: "Gastown", tags: ["Speakeasy", "Classic"], checkins: 176, trending: "Steady", topDrink: "Rye Manhattan", heat: 3, happyHour: "Mon–Fri 5–7pm", rankLabel: null, lat: 49.2840, lng: -123.1073 },
         { id: 115, name: "The Diamond", area: "Gastown", tags: ["Rooftop", "Cocktails"], checkins: 154, trending: "Steady", topDrink: "Gastown Mule", heat: 3, happyHour: "Sun–Thu 5–7pm · $9 drinks", rankLabel: null, lat: 49.2841, lng: -123.1063 },
@@ -475,33 +475,33 @@ const CITY_DATA = {
     /* ── USA — Northeast ── */
     "New York": [
         { id: 200, name: "Sip & Guzzle", area: "West Village", tags: ["Whisky", "Highballs"], checkins: 445, trending: "Hot", topDrink: "Japanese Highball", heat: 5, happyHour: null,
-            rankLabel: "#39 · 2025  ·  Best New Opening 2025", lat: 40.7335, lng: -74.0041 },
+            rankLabel: "World #39 (2025)  ·  Best New Opening 2025", lat: 40.7335, lng: -74.0041 },
         { id: 201, name: "Double Chicken Please", area: "Lower East Side", tags: ["Creative", "Cocktails"], checkins: 432, trending: "Ranked", topDrink: "Fried Chicken Colada", heat: 5, happyHour: null,
-            rankLabel: "#41 · 2025  ·  #14 · 2024", lat: 40.7178, lng: -73.9896 },
+            rankLabel: "World #41 (2025)  ·  World #14 (2024)", lat: 40.7178, lng: -73.9896 },
         { id: 202, name: "Superbueno", area: "East Village", tags: ["Latin", "Mexican-American"], checkins: 398, trending: "Ranked", topDrink: "Roasted Corn Sour", heat: 5, happyHour: "Mon–Fri 5–7pm · $10 cocktails",
-            rankLabel: "#12 · 2025  ·  #27 · 2024  ·  Best New Opening 2024", lat: 40.7265, lng: -73.9808 },
+            rankLabel: "World #12 (2025)  ·  World #27 (2024)  ·  Best New Opening 2024", lat: 40.7265, lng: -73.9808 },
         { id: 203, name: "Overstory", area: "Financial Dist", tags: ["Rooftop", "Upscale"], checkins: 387, trending: "Ranked", topDrink: "Rooftop Martini", heat: 5, happyHour: null,
-            rankLabel: "#46 · 2025  ·  #15 · 2024", lat: 40.7074, lng: -74.0085 },
+            rankLabel: "World #46 (2025)  ·  World #15 (2024)", lat: 40.7074, lng: -74.0085 },
         { id: 204, name: "Martiny's", area: "Gramercy", tags: ["Japanese", "Cocktails"], checkins: 356, trending: "Ranked", topDrink: "Sesame Old Fashioned", heat: 4, happyHour: null,
-            rankLabel: "#75 · 2025  ·  #24 · 2024  ·  Highest Climber 2024", lat: 40.7340, lng: -74.0046 },
+            rankLabel: "World #75 (2025)  ·  World #24 (2024)  ·  Highest Climber 2024", lat: 40.7340, lng: -74.0046 },
         { id: 205, name: "Katana Kitten", area: "West Village", tags: ["Japanese", "Gin"], checkins: 334, trending: "Ranked", topDrink: "Yuzu Highball", heat: 4, happyHour: "Mon–Fri 5–7pm · $12 cocktails",
-            rankLabel: "#12 · 2024  ·  #27 · 2023", lat: 40.7334, lng: -74.0027 },
+            rankLabel: "World #12 (2024)  ·  World #27 (2023)", lat: 40.7334, lng: -74.0027 },
         { id: 206, name: "Attaboy", area: "Lower East Side", tags: ["Speakeasy", "No menu"], checkins: 312, trending: "Ranked", topDrink: "Bartender's choice", heat: 4, happyHour: null,
-            rankLabel: "#72 · 2025  ·  #84 · 2024", lat: 40.7195, lng: -73.9882 },
+            rankLabel: "World #72 (2025)  ·  World #84 (2024)", lat: 40.7195, lng: -73.9882 },
         { id: 207, name: "Employees Only", area: "West Village", tags: ["Classic", "Late Night"], checkins: 298, trending: "Ranked", topDrink: "Mata Hari", heat: 4, happyHour: "Daily 5–7pm · $14 cocktails",
-            rankLabel: "#95 · 2025  ·  #97 · 2024", lat: 40.7340, lng: -74.0054 },
+            rankLabel: "World #95 (2025)  ·  World #97 (2024)", lat: 40.7340, lng: -74.0054 },
         { id: 208, name: "Dante", area: "Greenwich Vil.", tags: ["Italian", "Aperitivo"], checkins: 276, trending: "Ranked", topDrink: "Negroni", heat: 4, happyHour: "Mon–Fri 3–5pm · $13 cocktails",
-            rankLabel: "#20 · 2024  ·  #29 · 2022", lat: 40.7297, lng: -74.0028 },
+            rankLabel: "World #20 (2024)  ·  World #29 (2022)", lat: 40.7297, lng: -74.0028 },
         { id: 209, name: "Schmuck", area: "East Village", tags: ["Playful", "Creative"], checkins: 234, trending: "Hot", topDrink: "House Martini", heat: 4, happyHour: "Daily 5–7pm · $12 cocktails",
             rankLabel: null, lat: 40.7276, lng: -73.9832 },
         { id: 210, name: "Dead Rabbit", area: "Financial Dist", tags: ["Irish", "Heritage"], checkins: 254, trending: "Ranked", topDrink: "Irish Coffee", heat: 3, happyHour: "Mon–Fri 11am–5pm",
-            rankLabel: "#33 · 2024  ·  #46 · 2022", lat: 40.7037, lng: -74.0128 },
+            rankLabel: "World #33 (2024)  ·  World #46 (2022)", lat: 40.7037, lng: -74.0128 },
         { id: 211, name: "Maison Premiere", area: "Williamsburg", tags: ["Oyster Bar", "Absinthe"], checkins: 223, trending: "Steady", topDrink: "Absinthe Drip", heat: 3, happyHour: "Daily 4–7pm · $11 cocktails",
-            rankLabel: "#41 · 2024  ·  #91 · 2023", lat: 40.7140, lng: -73.9631 },
+            rankLabel: "World #41 (2024)  ·  World #91 (2023)", lat: 40.7140, lng: -73.9631 },
         { id: 212, name: "Bar Snack", area: "West Village", tags: ["New", "Creative"], checkins: 187, trending: "Hot", topDrink: "Rotating seasonal", heat: 4, happyHour: null,
-            rankLabel: "#3 · 2025", lat: 40.7335, lng: -74.0041 },
+            rankLabel: "World #3 (2025)", lat: 40.7335, lng: -74.0041 },
         { id: 213, name: "Angel's Share", area: "East Village", tags: ["Japanese", "Hidden"], checkins: 176, trending: "Steady", topDrink: "Japanese Whisky Cocktail", heat: 3, happyHour: null,
-            rankLabel: "#43 · 2024", lat: 40.7266, lng: -73.9860 },
+            rankLabel: "World #43 (2024)", lat: 40.7266, lng: -73.9860 },
     ],
     "Boston": [
         { id: 220, name: "Drink", area: "Fort Point", tags: ["No menu", "Classic"], checkins: 198, trending: "Hot", topDrink: "Bartender's choice", heat: 4, happyHour: null, rankLabel: null, lat: 42.3488, lng: -71.0486 },
@@ -509,9 +509,9 @@ const CITY_DATA = {
     ],
     "Washington DC": [
         { id: 230, name: "Service Bar", area: "Shaw", tags: ["Highballs", "Casual"], checkins: 245, trending: "Ranked", topDrink: "Highball Flight", heat: 5, happyHour: "Mon–Fri 5–7pm · $9 highballs",
-            rankLabel: "#11 · 2025  ·  #22 · 2024", lat: 38.9171, lng: -77.0229 },
+            rankLabel: "World #11 (2025)  ·  World #22 (2024)", lat: 38.9171, lng: -77.0229 },
         { id: 231, name: "Allegory", area: "Logan Circle", tags: ["Hotel", "Creative"], checkins: 221, trending: "Ranked", topDrink: "Narrative Cocktail", heat: 4, happyHour: null,
-            rankLabel: "#23 · 2024", lat: 38.9096, lng: -77.0298 },
+            rankLabel: "World #23 (2024)", lat: 38.9096, lng: -77.0298 },
         { id: 232, name: "Columbia Room", area: "Blagden Alley", tags: ["Tasting menu", "Upscale"], checkins: 187, trending: "Steady", topDrink: "Seasonal pairing", heat: 4, happyHour: null, rankLabel: null, lat: 38.9096, lng: -77.0218 },
     ],
     "Philadelphia": [
@@ -530,11 +530,11 @@ const CITY_DATA = {
     /* ── USA — Midwest ── */
     "Chicago": [
         { id: 290, name: "Kumiko", area: "West Loop", tags: ["Japanese", "Omakase"], checkins: 312, trending: "Ranked", topDrink: "Omakase menu", heat: 5, happyHour: null,
-            rankLabel: "#10 · 2025  ·  #19 · 2024", lat: 41.8833, lng: -87.6479 },
+            rankLabel: "World #10 (2025)  ·  World #19 (2024)", lat: 41.8833, lng: -87.6479 },
         { id: 291, name: "Best Intentions", area: "Wicker Park", tags: ["Neighbourhood", "Fun"], checkins: 245, trending: "Ranked", topDrink: "Wondermint Malted", heat: 4, happyHour: "Daily 5–7pm · $9 drinks",
-            rankLabel: "#25 · 2025  ·  #48 · 2024", lat: 41.9086, lng: -87.6797 },
+            rankLabel: "World #25 (2025)  ·  World #48 (2024)", lat: 41.9086, lng: -87.6797 },
         { id: 292, name: "Meadowlark", area: "West Town", tags: ["Local spirits", "Creative"], checkins: 223, trending: "Ranked", topDrink: "Regional Menu", heat: 4, happyHour: "Mon–Fri 5–7pm · $10 cocktails",
-            rankLabel: "#32 · 2024", lat: 41.8952, lng: -87.6737 },
+            rankLabel: "World #32 (2024)", lat: 41.8952, lng: -87.6737 },
         { id: 293, name: "Scofflaw", area: "Logan Square", tags: ["Gin", "Neighbourhood"], checkins: 187, trending: "Steady", topDrink: "Gin & Tonic flight", heat: 3, happyHour: "Mon–Fri 5–7pm · $8 cocktails", rankLabel: null, lat: 41.9275, lng: -87.7045 },
     ],
     "Detroit": [
@@ -546,27 +546,27 @@ const CITY_DATA = {
     /* ── USA — West ── */
     "Los Angeles": [
         { id: 320, name: "Thunderbolt", area: "Silver Lake", tags: ["Sustainability", "Cocktails"], checkins: 345, trending: "Ranked", topDrink: "Mezcal Thunderbolt", heat: 5, happyHour: null,
-            rankLabel: "#24 · 2025  ·  #89 · 2023  ·  NA Sustainable Bar Award 2025 (NA)", lat: 34.0877, lng: -118.2688 },
+            rankLabel: "World #24 (2025)  ·  World #89 (2023)  ·  NA Sustainable Bar Award 2025 (NA)", lat: 34.0877, lng: -118.2688 },
         { id: 321, name: "Mírate", area: "Los Feliz", tags: ["Mexican", "Mezcal"], checkins: 287, trending: "Ranked", topDrink: "Corn Silk Margarita", heat: 4, happyHour: "Mon–Fri 5–7pm · $12 cocktails",
-            rankLabel: "#93 · 2025  ·  #46 · 2024", lat: 34.1050, lng: -118.2842 },
+            rankLabel: "World #93 (2025)  ·  World #46 (2024)", lat: 34.1050, lng: -118.2842 },
         { id: 322, name: "Here's Looking At You", area: "Koreatown", tags: ["Creative", "Wine bar"], checkins: 243, trending: "Hot", topDrink: "Seasonal cocktail", heat: 4, happyHour: "Mon–Fri 5–7pm · $10 drinks", rankLabel: null, lat: 34.0592, lng: -118.3075 },
         { id: 323, name: "Harvard & Stone", area: "Hollywood", tags: ["Dive", "Live music"], checkins: 198, trending: "Steady", topDrink: "Whisky Sour", heat: 3, happyHour: "Daily 4–8pm · $8 cocktails", rankLabel: null, lat: 34.1016, lng: -118.3092 },
     ],
     "San Francisco": [
         { id: 330, name: "True Laurel", area: "Mission", tags: ["Sustainable", "Natural wine"], checkins: 276, trending: "Ranked", topDrink: "Natural Wine Cocktail", heat: 5, happyHour: null,
-            rankLabel: "#64 · 2025  ·  #30 · 2024", lat: 37.7618, lng: -122.4194 },
+            rankLabel: "World #64 (2025)  ·  World #30 (2024)", lat: 37.7618, lng: -122.4194 },
         { id: 331, name: "Trick Dog", area: "Mission", tags: ["Creative", "Rotating"], checkins: 243, trending: "Hot", topDrink: "Seasonal menu", heat: 4, happyHour: "Mon–Fri 4–6pm · $10 cocktails", rankLabel: null, lat: 37.7598, lng: -122.4124 },
         { id: 332, name: "ABV", area: "Mission", tags: ["Neighbourhood", "Craft"], checkins: 198, trending: "Steady", topDrink: "Sloe Gin Fizz", heat: 3, happyHour: "Daily 4–6pm · $9 drinks", rankLabel: null, lat: 37.7615, lng: -122.4210 },
     ],
     "Seattle": [
         { id: 340, name: "Needle & Thread", area: "Capitol Hill", tags: ["Craft", "Pacific NW"], checkins: 234, trending: "Ranked", topDrink: "Pacific NW Sour", heat: 4, happyHour: null,
-            rankLabel: "#40 · 2024", lat: 47.6237, lng: -122.3148 },
+            rankLabel: "World #40 (2024)", lat: 47.6237, lng: -122.3148 },
         { id: 341, name: "Navy Strength", area: "Belltown", tags: ["Tiki", "Rum"], checkins: 198, trending: "Hot", topDrink: "Royal Navy Grog", heat: 4, happyHour: "Mon–Fri 5–7pm · $10 cocktails", rankLabel: null, lat: 47.6145, lng: -122.3509 },
         { id: 342, name: "Canon", area: "Capitol Hill", tags: ["Whisky", "10,000 bottles"], checkins: 176, trending: "Steady", topDrink: "Rare Whisky flight", heat: 3, happyHour: null, rankLabel: null, lat: 47.6230, lng: -122.3220 },
     ],
     "Las Vegas": [
         { id: 350, name: "Herbs & Rye", area: "Off-Strip", tags: ["Classics", "Value"], checkins: 312, trending: "Ranked", topDrink: "Classic Sour", heat: 5, happyHour: "Mon–Fri 5–7pm · $8 cocktails",
-            rankLabel: "#25 · 2024", lat: 36.1631, lng: -115.1640 },
+            rankLabel: "World #25 (2024)", lat: 36.1631, lng: -115.1640 },
         { id: 351, name: "The Laundry Room", area: "Downtown", tags: ["Speakeasy", "No sign"], checkins: 243, trending: "Hot", topDrink: "Bartender's choice", heat: 4, happyHour: null, rankLabel: null, lat: 36.1699, lng: -115.1398 },
     ],
     "Portland": [
@@ -575,7 +575,7 @@ const CITY_DATA = {
     ],
     "Denver": [
         { id: 370, name: "Williams & Graham", area: "LoHi", tags: ["Speakeasy", "Classics"], checkins: 243, trending: "Ranked", topDrink: "Prohibition Punch", heat: 4, happyHour: null,
-            rankLabel: "#42 · 2024", lat: 39.7621, lng: -104.9839 },
+            rankLabel: "World #42 (2024)", lat: 39.7621, lng: -104.9839 },
         { id: 371, name: "Death & Co Denver", area: "RiNo", tags: ["Creative", "Cocktails"], checkins: 198, trending: "Rising", topDrink: "Rotating menu", heat: 4, happyHour: null, rankLabel: null, lat: 39.7665, lng: -104.9733 },
         { id: 372, name: "Curio", area: "Capitol Hill", tags: ["Creative", "Seasonal"], checkins: 165, trending: "Hot", topDrink: "Rocky Mountain Sour", heat: 3, happyHour: "Mon–Fri 5–7pm · $9 cocktails", rankLabel: null, lat: 39.7358, lng: -104.9829 },
     ],
@@ -594,13 +594,13 @@ const CITY_DATA = {
         { id: 393, name: "Pisco & Lazo", area: "Midtown", tags: ["Peruvian", "Pisco"], checkins: 143, trending: "Rising", topDrink: "Pisco Sour", heat: 3, happyHour: "Tue–Sat 5–7pm", rankLabel: null, lat: 29.7404, lng: -95.3698 },
     ],
     "Dallas": [
-        { id: 400, name: "Apothecary", area: "Lower Greenville", tags: ["Creative", "Michelin"], checkins: 256, trending: "Hot", topDrink: "Rotating seasonal", heat: 5, happyHour: null, rankLabel: "James Beard Semifinalist 2024 · Michelin Exceptional Cocktails 2024", lat: 32.8338, lng: -96.7746 },
+        { id: 400, name: "Apothecary", area: "Lower Greenville", tags: ["Creative", "Michelin"], checkins: 256, trending: "Hot", topDrink: "Rotating seasonal", heat: 5, happyHour: null, rankLabel: "James Beard Semifinalist 2024  ·  Michelin Exceptional Cocktails 2024", lat: 32.8338, lng: -96.7746 },
         { id: 401, name: "Black Swan Saloon", area: "East Dallas", tags: ["Classics", "Speakeasy"], checkins: 198, trending: "Rising", topDrink: "House Freezer Martini", heat: 4, happyHour: "Daily 5–7pm · $9 drinks", rankLabel: null, lat: 32.7853, lng: -96.7336 },
         { id: 402, name: "Midnight Rambler", area: "Downtown", tags: ["Hotel", "Upscale"], checkins: 176, trending: "Steady", topDrink: "Smoked Manhattan", heat: 4, happyHour: null, rankLabel: null, lat: 32.7767, lng: -96.7970 },
         { id: 403, name: "Ayahuasca Cantina", area: "Oak Cliff", tags: ["Mezcal", "Agave"], checkins: 143, trending: "Steady", topDrink: "Taloc Negroni", heat: 3, happyHour: "Wed–Sat 5–8pm", rankLabel: null, lat: 32.7423, lng: -96.8312 },
     ],
     "Miami": [
-        { id: 260, name: "Café La Trova", area: "Little Havana", tags: ["Cuban", "Heritage"], checkins: 312, trending: "Ranked", topDrink: "Mojito Royale", heat: 5, happyHour: "Mon–Fri 4–7pm · $10 cocktails", rankLabel: "#82 (2025) · NA #13 (2024)", lat: 25.7661, lng: -80.2346 },
+        { id: 260, name: "Café La Trova", area: "Little Havana", tags: ["Cuban", "Heritage"], checkins: 312, trending: "Ranked", topDrink: "Mojito Royale", heat: 5, happyHour: "Mon–Fri 4–7pm · $10 cocktails", rankLabel: "World #82 (2025)  ·  NA #13 (2024)", lat: 25.7661, lng: -80.2346 },
         { id: 261, name: "The Broken Shaker", area: "Mid Beach", tags: ["Poolside", "Creative"], checkins: 267, trending: "Hot", topDrink: "Cucumber Gimlet", heat: 4, happyHour: "Daily 5–7pm · $12 cocktails", rankLabel: null, lat: 25.8084, lng: -80.1296 },
         { id: 404, name: "Sweet Liberty", area: "Mid Beach", tags: ["Neighbourhood", "Fun"], checkins: 223, trending: "Steady", topDrink: "Rum Punch", heat: 4, happyHour: "Daily 4–7pm · $9 drinks", rankLabel: null, lat: 25.8042, lng: -80.1296 },
         { id: 405, name: "Bar Leña", area: "Wynwood", tags: ["Spanish", "Cocktails"], checkins: 187, trending: "New", topDrink: "Sherry Cobbler", heat: 3, happyHour: "Wed–Sat 6–8pm · $11 drinks", rankLabel: null, lat: 25.8004, lng: -80.1992 },
@@ -633,7 +633,7 @@ const CITY_DATA = {
         { id: 461, name: "The Porch", area: "Old Town", tags: ["Rooftop", "Fun"], checkins: 132, trending: "Rising", topDrink: "Cucumber Margarita", heat: 3, happyHour: "Daily 3–6pm", rankLabel: null, lat: 33.4954, lng: -111.9226 },
     ],
     "New Orleans": [
-        { id: 250, name: "Jewel of the South", area: "French Quarter", tags: ["Heritage", "Classic"], checkins: 376, trending: "Ranked", topDrink: "Ramos Gin Fizz", heat: 5, happyHour: null, rankLabel: "#44 (2025) · #34 (2024) · NA #6 (2024)", lat: 29.9589, lng: -90.0634 },
+        { id: 250, name: "Jewel of the South", area: "French Quarter", tags: ["Heritage", "Classic"], checkins: 376, trending: "Ranked", topDrink: "Ramos Gin Fizz", heat: 5, happyHour: null, rankLabel: "World #44 (2025)  ·  World #34 (2024)  ·  NA #6 (2024)", lat: 29.9589, lng: -90.0634 },
         { id: 251, name: "Cure", area: "Freret St", tags: ["Neighbourhood", "Gin"], checkins: 243, trending: "Ranked", topDrink: "Pimm's Cup", heat: 4, happyHour: "Tue–Fri 5–7pm · $8 cocktails", rankLabel: "NA #47 (2024)", lat: 29.9397, lng: -90.1078 },
         { id: 252, name: "Bar Marilou", area: "Marigny", tags: ["Hotel", "Elegant"], checkins: 198, trending: "Hot", topDrink: "Champagne Cocktail", heat: 4, happyHour: "Daily 5–7pm · $12 cocktails", rankLabel: null, lat: 29.9621, lng: -90.0572 },
     ],
@@ -676,36 +676,36 @@ const CITY_DATA = {
     /* ── Mexico ── */
     "Mexico City": [
         { id: 400, name: "Handshake Speakeasy", area: "Juárez", tags: ["Innovative", "Speakeasy"], checkins: 521, trending: "Ranked", topDrink: "Mexi-Thai", heat: 5, happyHour: null,
-            rankLabel: "#2 · 2025  ·  #1 · 2024  ·  Best Bar in N.America 2024–25", lat: 19.4272, lng: -99.1591 },
+            rankLabel: "World #2 (2025)  ·  World #1 (2024)  ·  Best Bar in N.America 2024–25", lat: 19.4272, lng: -99.1591 },
         { id: 401, name: "Licorería Limantour", area: "Roma Norte", tags: ["Agave", "Iconic"], checkins: 432, trending: "Ranked", topDrink: "Mezcal Negroni", heat: 5, happyHour: "Mon–Fri 5–7pm · 2x1",
-            rankLabel: "#52 · 2025  ·  #7 · 2023", lat: 19.4189, lng: -99.1617 },
+            rankLabel: "World #52 (2025)  ·  World #7 (2023)", lat: 19.4189, lng: -99.1617 },
         { id: 402, name: "Tlecān", area: "Polanco", tags: ["Indigenous", "Agave"], checkins: 387, trending: "Ranked", topDrink: "Corn Husk Mezcal", heat: 5, happyHour: null,
-            rankLabel: "#23 · 2025  ·  #20 · 2024", lat: 19.4284, lng: -99.1966 },
+            rankLabel: "World #23 (2025)  ·  World #20 (2024)", lat: 19.4284, lng: -99.1966 },
         { id: 403, name: "Bar Mauro", area: "Condesa", tags: ["New", "Creative"], checkins: 298, trending: "Hot", topDrink: "Seasonal menu", heat: 4, happyHour: null,
-            rankLabel: "#54 · 2025  ·  One to Watch 2025", lat: 19.4189, lng: -99.1590 },
+            rankLabel: "World #54 (2025)  ·  One to Watch 2025", lat: 19.4189, lng: -99.1590 },
         { id: 404, name: "Baltra Bar", area: "Roma Norte", tags: ["Community", "Cocktails"], checkins: 276, trending: "Ranked", topDrink: "Seasonal agave", heat: 4, happyHour: "Tue–Sat 6–8pm · 2x1",
-            rankLabel: "#78 · 2025  ·  #83 · 2024", lat: 19.4189, lng: -99.1590 },
+            rankLabel: "World #78 (2025)  ·  World #83 (2024)", lat: 19.4189, lng: -99.1590 },
     ],
     /* ── International ── */
     "London": [
         { id: 500, name: "Tayēr + Elementary", area: "Shoreditch", tags: ["Creative", "World Top 5"], checkins: 412, trending: "Ranked", topDrink: "Seasonal Tasting Set", heat: 5, happyHour: null,
-            rankLabel: "#5 · 2025  ·  #4 · 2024", lat: 51.5265, lng: -0.0874 },
+            rankLabel: "World #5 (2025)  ·  World #4 (2024)", lat: 51.5265, lng: -0.0874 },
         { id: 501, name: "Connaught Bar", area: "Mayfair", tags: ["Luxury", "Martini"], checkins: 387, trending: "Ranked", topDrink: "Connaught Martini", heat: 5, happyHour: null,
-            rankLabel: "#6 · 2025  ·  #13 · 2024", lat: 51.5118, lng: -0.1482 },
+            rankLabel: "World #6 (2025)  ·  World #13 (2024)", lat: 51.5118, lng: -0.1482 },
         { id: 502, name: "Satan's Whiskers", area: "Bethnal Green", tags: ["Classic", "Neighbourhood"], checkins: 298, trending: "Ranked", topDrink: "Satan's Whiskers", heat: 4, happyHour: "Daily 5–7pm · £7 cocktails",
-            rankLabel: "#21 · 2025", lat: 51.5288, lng: -0.0576 },
+            rankLabel: "World #21 (2025)", lat: 51.5288, lng: -0.0576 },
         { id: 503, name: "Scarfes Bar", area: "Holborn", tags: ["Hotel", "Intimate"], checkins: 245, trending: "Ranked", topDrink: "Scarfes Martini", heat: 4, happyHour: null,
-            rankLabel: "#31 · 2025", lat: 51.5160, lng: -0.1165 },
+            rankLabel: "World #31 (2025)", lat: 51.5160, lng: -0.1165 },
         { id: 504, name: "Three Sheets Soho", area: "Soho", tags: ["New", "Cocktails"], checkins: 198, trending: "Hot", topDrink: "Rotating seasonal", heat: 4, happyHour: "Mon–Fri 5–7pm · £8 cocktails",
-            rankLabel: "#80 · 2025", lat: 51.5138, lng: -0.1326 },
+            rankLabel: "World #80 (2025)", lat: 51.5138, lng: -0.1326 },
     ],
     "Paris": [
         { id: 510, name: "The Cambridge Public House", area: "11th arr.", tags: ["Natural wine", "Cocktails"], checkins: 356, trending: "Ranked", topDrink: "Seasonal menu", heat: 5, happyHour: null,
-            rankLabel: "#20 · 2025  ·  #19 · 2024  ·  Highest Climber 2024", lat: 48.8603, lng: 2.3832 },
+            rankLabel: "World #20 (2025)  ·  World #19 (2024)  ·  Highest Climber 2024", lat: 48.8603, lng: 2.3832 },
         { id: 511, name: "Bar Nouveau", area: "10th arr.", tags: ["New", "French spirits"], checkins: 287, trending: "Hot", topDrink: "Gin Fizz", heat: 4, happyHour: "Daily 6–8pm · €8 cocktails",
-            rankLabel: "#17 · 2025  ·  Best New Opening 2024 (Europe)", lat: 48.8719, lng: 2.3502 },
+            rankLabel: "World #17 (2025)  ·  Best New Opening 2024 (Europe)", lat: 48.8719, lng: 2.3502 },
         { id: 512, name: "Danico", area: "2nd arr.", tags: ["Italian", "Classic"], checkins: 245, trending: "Ranked", topDrink: "Negroni Bianco", heat: 4, happyHour: null,
-            rankLabel: "#30 · 2025  ·  #49 · 2024", lat: 48.8650, lng: 2.3481 },
+            rankLabel: "World #30 (2025)  ·  World #49 (2024)", lat: 48.8650, lng: 2.3481 },
         { id: 513, name: "Little Red Door", area: "Marais", tags: ["Creative", "Seasonal"], checkins: 223, trending: "Steady", topDrink: "Seasonal concept menu", heat: 3, happyHour: null, rankLabel: null, lat: 48.8603, lng: 2.3574 },
     ],
 };
@@ -729,6 +729,24 @@ function TrendingTab({ onBarTap, userCity = "Toronto", userTastes = [], bars = [
     const [saveToast, setSaveToast] = useState(null);
     const [citySearch, setCitySearch] = useState("");
     const [showCityPicker, setShowCityPicker] = useState(false);
+    const [liveBars, setLiveBars] = useState([]);
+    const [liveLoading, setLiveLoading] = useState(false);
+    const [liveError, setLiveError] = useState(null);
+    const isKnownCity = Object.prototype.hasOwnProperty.call(CITY_DATA, city);
+    useEffect(() => {
+        if (isKnownCity) {
+            setLiveBars([]);
+            setLiveError(null);
+            return;
+        }
+        let cancelled = false;
+        setLiveLoading(true);
+        setLiveError(null);
+        searchGooglePlacesBars(city)
+            .then(results => { if (!cancelled) { setLiveBars(results); setLiveLoading(false); } })
+            .catch(err => { if (!cancelled) { setLiveError(err.message); setLiveLoading(false); } });
+        return () => { cancelled = true; };
+    }, [city, isKnownCity]);
     const CITY_GROUPS = [
         { region: "🇨🇦 Canada", cities: ["Toronto", "Montreal", "Vancouver"] },
         { region: "🗽 Northeast USA", cities: ["New York", "Boston", "Washington DC", "Philadelphia", "Pittsburgh", "Baltimore"] },
@@ -812,18 +830,20 @@ function TrendingTab({ onBarTap, userCity = "Toronto", userTastes = [], bars = [
                     React.createElement("div", { style: { fontSize: 10, color: C.muted, letterSpacing: ".1em", textTransform: "uppercase", marginBottom: 5, fontWeight: 600 } }, group.region),
                     React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5 } }, group.cities.map(c => (React.createElement("button", { key: c, onClick: () => { setCity(c); setShowCityPicker(false); setCitySearch(""); setFilter("All"); }, style: { padding: "5px 13px", borderRadius: 20, border: `1.5px solid ${c === city ? C.amber : C.border}`, background: c === city ? C.cream : "transparent", color: c === city ? C.amberD : C.body, fontSize: 12, fontFamily: "inherit", cursor: "pointer", fontWeight: c === city ? 600 : 400, transition: "all .15s" } }, c))))))))))),
             React.createElement("div", { style: { display: "flex", gap: 8, padding: "0 18px 12px", overflowX: "auto", scrollbarWidth: "none" } }, FILTER_OPTS.map(f => React.createElement(Chip, { key: f, active: filter === f, onClick: () => setFilter(f) }, f)))),
-        showMap && filtered.filter(b => b.lat).length > 0 && (React.createElement("div", { style: { padding: "12px 14px 4px" } },
-            React.createElement(MiniMap, { bars: filtered.filter(b => b.lat), height: 190, onBarClick: b => onBarTap(ALL_BARS.find(x => x.id === b.id) || Object.assign(Object.assign({}, b), { saved: false, visited: false, myRating: null, dist: "—", tags: b.tags })) }))),
+        showMap && (isKnownCity ? filtered : liveBars).filter(b => b.lat).length > 0 && (React.createElement("div", { style: { padding: "12px 14px 4px" } },
+            React.createElement(MiniMap, { bars: (isKnownCity ? filtered : liveBars).filter(b => b.lat), height: 190, onBarClick: b => onBarTap(ALL_BARS.find(x => x.id === b.id) || Object.assign(Object.assign({}, b), { saved: false, visited: false, myRating: null, dist: "—", tags: b.tags })) }))),
         saveToast && (React.createElement("div", { style: { position: "fixed", bottom: 100, left: "50%", transform: "translateX(-50%)", background: C.dark, color: "#fff", borderRadius: 20, padding: "10px 20px", fontSize: 13, fontWeight: 500, zIndex: 300, whiteSpace: "nowrap", boxShadow: "0 4px 16px rgba(0,0,0,.25)", pointerEvents: "none" } },
             "\uD83D\uDD16 ",
             saveToast)),
         React.createElement("div", { style: { padding: "10px 18px 4px", display: "flex", justifyContent: "space-between" } },
             React.createElement("span", { style: { fontSize: 12, color: C.muted } }, filter === "For You"
                 ? (derivedTastes.length >= 2 ? "✨ Based on your orders & taste" : "✨ Based on your taste preferences")
-                : filtered.length > 0
+                : isKnownCity && filtered.length > 0
                     ? `🏅 World & NA ranked bars in ${city} · ${filtered.length} ${filtered.length === 1 ? "bar" : "bars"}`
-                    : null)),
-        filter === "Top Rated" && filtered.length === 0 && (React.createElement("div", { style: { padding: "48px 28px", textAlign: "center" } },
+                    : !isKnownCity && liveBars.length > 0
+                        ? `🔍 Bars in ${city} · ${liveBars.length} ${liveBars.length === 1 ? "result" : "results"}`
+                        : null)),
+        filter === "Top Rated" && isKnownCity && filtered.length === 0 && (React.createElement("div", { style: { padding: "48px 28px", textAlign: "center" } },
             React.createElement("div", { style: { fontSize: 40, marginBottom: 14 } }, "\uD83C\uDF78"),
             React.createElement("div", { style: { fontSize: 16, fontWeight: 700, color: C.dark, marginBottom: 8 } },
                 "No ranked bars in ",
@@ -833,6 +853,25 @@ function TrendingTab({ onBarTap, userCity = "Toronto", userTastes = [], bars = [
                 city,
                 " doesn't have bars on the World or NA 50 Best lists yet. See what we'd recommend for you instead."),
             React.createElement("button", { onClick: () => setFilter("For You"), style: { background: C.amber, color: "#fff", border: "none", borderRadius: 10, padding: "12px 28px", fontSize: 14, fontFamily: "inherit", cursor: "pointer", fontWeight: 700 } }, "See For You \u2192"))),
+        filter === "Top Rated" && !isKnownCity && liveLoading && (React.createElement("div", { style: { padding: "48px 28px", textAlign: "center", color: C.muted, fontSize: 13 } },
+            React.createElement("div", { style: { fontSize: 32, marginBottom: 10 } }, "\uD83D\uDD0D"),
+            `Searching bars in ${city}\u2026`)),
+        filter === "Top Rated" && !isKnownCity && !liveLoading && liveError && (React.createElement("div", { style: { padding: "48px 28px", textAlign: "center" } },
+            React.createElement("div", { style: { fontSize: 32, marginBottom: 10 } }, "\u26A0\uFE0F"),
+            React.createElement("div", { style: { fontSize: 14, fontWeight: 600, color: C.dark, marginBottom: 6 } }, "Couldn't search bars right now"),
+            React.createElement("div", { style: { fontSize: 12, color: C.muted, maxWidth: 280, margin: "0 auto" } }, liveError))),
+        filter === "Top Rated" && !isKnownCity && !liveLoading && !liveError && liveBars.length === 0 && (React.createElement("div", { style: { padding: "48px 28px", textAlign: "center" } },
+            React.createElement("div", { style: { fontSize: 40, marginBottom: 14 } }, "\uD83C\uDF78"),
+            React.createElement("div", { style: { fontSize: 16, fontWeight: 700, color: C.dark, marginBottom: 8 } }, "No bars found in ", city),
+            React.createElement("div", { style: { fontSize: 13, color: C.muted, lineHeight: 1.75, marginBottom: 24, maxWidth: 280, margin: "0 auto 24px" } }, "Try a different spelling, or check out recommendations based on your taste."),
+            React.createElement("button", { onClick: () => setFilter("For You"), style: { background: C.amber, color: "#fff", border: "none", borderRadius: 10, padding: "12px 28px", fontSize: 14, fontFamily: "inherit", cursor: "pointer", fontWeight: 700 } }, "See For You \u2192"))),
+        filter === "Top Rated" && !isKnownCity && !liveLoading && liveBars.length > 0 && (React.createElement(React.Fragment, null,
+            liveBars.map(bar => (React.createElement("div", { key: bar.id, style: { borderBottom: `1px solid ${C.border}`, background: C.card, padding: "13px 18px" } },
+                React.createElement("div", { style: { fontSize: 15, fontWeight: 700, color: C.dark } }, bar.name),
+                React.createElement("div", { style: { fontSize: 12, color: C.muted, marginTop: 2 } }, bar.area),
+                bar.rating && (React.createElement("div", { style: { fontSize: 12, color: C.amberD, marginTop: 4, fontWeight: 600 } },
+                    "\u2B50 ", bar.rating.toFixed(1), " · ", bar.ratingCount, " reviews"))))),
+            React.createElement("div", { style: { padding: "14px 18px", fontSize: 10, color: C.muted, textAlign: "center" } }, "Search results powered by Google"))),
         filtered.map((bar, i) => {
             var _a;
             return (React.createElement("div", { key: bar.id, onClick: () => onBarTap(ALL_BARS.find(x => x.id === bar.id) || Object.assign(Object.assign({}, bar), { saved: false, visited: false, myRating: null, dist: "—" })), style: { borderBottom: `1px solid ${C.border}`, background: C.card, cursor: "pointer" } },
@@ -1084,6 +1123,43 @@ function getForYouDrink(bar, userTastes) {
     // Fallback: use the user's first taste preference regardless of tag match
     const fallback = TASTE_PROFILES[userTastes[0]];
     return fallback ? fallback.drink : null;
+}
+/* ─── Live bar search (Google Places API) for cities outside the curated ranking dataset ─── */
+const GOOGLE_PLACES_API_KEY = "PASTE_YOUR_KEY_HERE";
+async function searchGooglePlacesBars(cityName) {
+    const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "X-Goog-Api-Key": GOOGLE_PLACES_API_KEY,
+            "X-Goog-FieldMask": "places.id,places.displayName,places.formattedAddress,places.rating,places.userRatingCount,places.location",
+        },
+        body: JSON.stringify({ textQuery: `cocktail bars in ${cityName}`, maxResultCount: 15 }),
+    });
+    if (!res.ok) {
+        const text = await res.text().catch(() => "");
+        throw new Error(`Places API error ${res.status}: ${text.slice(0, 200)}`);
+    }
+    const data = await res.json();
+    return (data.places || []).map(p => ({
+        id: p.id,
+        name: (p.displayName && p.displayName.text) || "Unnamed bar",
+        area: p.formattedAddress || "",
+        tags: ["Bar"],
+        checkins: p.userRatingCount || 0,
+        trending: null,
+        topDrink: null,
+        heat: p.rating ? Math.round(p.rating) : null,
+        happyHour: null,
+        rankLabel: null,
+        rating: p.rating || null,
+        ratingCount: p.userRatingCount || 0,
+        lat: p.location ? p.location.latitude : null,
+        lng: p.location ? p.location.longitude : null,
+        saved: false,
+        visited: false,
+        isLiveResult: true,
+    }));
 }
 function Onboarding({ onDone }) {
     const [step, setStep] = useState(0); // 0=city, 1=taste
