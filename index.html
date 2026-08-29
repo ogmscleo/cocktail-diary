@@ -7,6 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
     *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+    html{background:#EDE6D8}
     body{background:#FAFAF7;font-family:"Inter",system-ui,sans-serif}
     ::-webkit-scrollbar{width:0;height:0}
     input,textarea,button{font-family:inherit}
@@ -14,6 +15,11 @@
     #splash{position:fixed;inset:0;background:#FAFAF7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;z-index:9999}
     .spin{width:34px;height:34px;border:3px solid #F0EBE0;border-top-color:#D4893A;border-radius:50%;animation:sp .8s linear infinite}
     @keyframes sp{to{transform:rotate(360deg)}}
+    @media (min-width:431px){
+      body{display:flex;justify-content:center}
+      #root{width:100%}
+      .app-shell{box-shadow:0 0 0 1px #E8E2D5, 0 20px 60px rgba(26,20,16,.12);min-height:100vh}
+    }
   </style>
 </head>
 <body>
@@ -1314,10 +1320,10 @@ function App() {
     const goBar = bar => setDetail(bars.find(b => b.id === bar.id) || bar);
     if (!onboarded)
         return (React.createElement(React.Fragment, null,
-            React.createElement("div", { style: { maxWidth: 430, margin: "0 auto", fontFamily: "'Inter',system-ui,sans-serif" } },
+            React.createElement("div", { className: "app-shell", style: { maxWidth: 430, margin: "0 auto", background: C.bg, fontFamily: "'Inter',system-ui,sans-serif" } },
                 React.createElement(Onboarding, { onDone: ({ city, tastes }) => { setUserCity(city); setUserTastes(tastes || []); setOnboarded(true); } }))));
     return (React.createElement(React.Fragment, null,
-        React.createElement("div", { style: { maxWidth: 430, margin: "0 auto", background: C.bg, minHeight: "100vh", fontFamily: "'Inter',system-ui,sans-serif", color: C.dark } },
+        React.createElement("div", { className: "app-shell", style: { maxWidth: 430, margin: "0 auto", background: C.bg, minHeight: "100vh", fontFamily: "'Inter',system-ui,sans-serif", color: C.dark } },
             detail ? (React.createElement(BarDetail, { bar: detail, onBack: () => setDetail(null) })) : (React.createElement(React.Fragment, null,
                 tab === "home" && React.createElement(HomeTab, { bars: bars, setBars: setBars, onBarTap: goBar, userCity: userCity, userTastes: userTastes, onGoExplore: () => setTab("explore") }),
                 tab === "explore" && React.createElement(TrendingTab, { onBarTap: goBar, userCity: userCity, userTastes: userTastes, bars: bars, setBars: setBars }),
