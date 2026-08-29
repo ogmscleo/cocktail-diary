@@ -1111,8 +1111,6 @@ function Onboarding({ onDone }) {
     const canNext0 = city.length > 0;
     const canNext1 = tastes.size > 0;
     return (React.createElement("div", { style: { minHeight: "100vh", background: C.bg, display: "flex", flexDirection: "column", padding: "0 24px" } },
-        React.createElement("div", { style: { height: 3, background: C.border, margin: "0 -24px", position: "relative" } },
-            React.createElement("div", { style: { height: "100%", background: C.amber, width: step === 0 ? "50%" : "100%", transition: "width .4s ease", borderRadius: "0 2px 2px 0" } })),
         React.createElement("div", { style: { flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", paddingTop: 20 } },
             step === 0 && (React.createElement(React.Fragment, null,
                 React.createElement("div", { style: { fontSize: 28, fontWeight: 700, color: C.dark, marginBottom: 6 } }, "Where are you based?"),
