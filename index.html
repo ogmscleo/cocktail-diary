@@ -1118,6 +1118,9 @@ function Onboarding({ onDone }) {
                 React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 20 } }, QUICK_CITIES.map(c => (React.createElement("button", { key: c, onClick: () => { setCity(c); setCityInput(c); }, style: { padding: "8px 16px", borderRadius: 20, border: `1.5px solid ${city === c ? C.amber : C.border}`, background: city === c ? C.cream : "transparent", color: city === c ? C.amberD : C.body, fontSize: 13, fontFamily: "inherit", cursor: "pointer", fontWeight: city === c ? 600 : 400, transition: "all .15s" } }, c)))),
                 React.createElement("input", { value: cityInput, onChange: e => { setCityInput(e.target.value); setCity(e.target.value); }, placeholder: "Or type any city\u2026", style: { width: "100%", background: C.faint, border: `1.5px solid ${C.border}`, borderRadius: 10, padding: "12px 14px", fontSize: 14, fontFamily: "inherit", color: C.dark, outline: "none", boxSizing: "border-box" } }))),
             step === 1 && (React.createElement(React.Fragment, null,
+                React.createElement("button", { onClick: () => setStep(0), style: { display: "flex", alignItems: "center", gap: 4, background: "none", border: "none", color: C.muted, fontSize: 13, fontFamily: "inherit", fontWeight: 500, cursor: "pointer", padding: 0, marginBottom: 16, alignSelf: "flex-start" } },
+                    I.back,
+                    " Back"),
                 React.createElement("div", { style: { fontSize: 28, fontWeight: 700, color: C.dark, marginBottom: 6 } }, "What do you love?"),
                 React.createElement("div", { style: { fontSize: 15, color: C.muted, marginBottom: 28 } }, "Pick your cocktail styles. We'll personalise your feed."),
                 React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 } }, TASTE_OPTIONS.map(t => {
