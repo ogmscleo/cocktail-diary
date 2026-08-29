@@ -74,8 +74,8 @@ const ALL_BARS = [
     { id: 8, name: "Library Bar", area: "Downtown", dist: "2.8 km", visited: false, saved: false, topDrink: "Birdbath Martini", myRating: null, tags: ["Hotel Bar", "Classic"], naRank: 19, worldRank: null, rankLabel: "", lat: 43.6476, lng: -79.3825 },
     { id: 9, name: "Mother", area: "Parkdale", dist: "3.2 km", visited: false, saved: false, topDrink: "House Daiquiri", myRating: null, tags: ["Neighbourhood", "Casual"], naRank: 22, worldRank: null, rankLabel: "", lat: 43.6482, lng: -79.4431, city: "Toronto" },
     // New York — saved bars
-    { id: 20, name: "Double Chicken Please", area: "Lower East Side", dist: "—", visited: true, saved: true, topDrink: "Fried Chicken Colada", myRating: 5, tags: ["Creative", "Cocktails"], naRank: null, worldRank: 14, rankLabel: "", lat: 40.7178, lng: -73.9896, city: "New York" },
-    { id: 21, name: "Superbueno", area: "East Village", dist: "—", visited: false, saved: true, topDrink: "Chilhuacle Sour", myRating: null, tags: ["Latin", "Cocktails"], naRank: 2, worldRank: null, rankLabel: "#2 · 2025  ·  NA Best Bar 2024", lat: 40.7265, lng: -73.9808, city: "New York" },
+    { id: 20, name: "Double Chicken Please", area: "Lower East Side", dist: "—", visited: true, saved: true, topDrink: "Fried Chicken Colada", myRating: 5, tags: ["Creative", "Cocktails"], naRank: null, worldRank: 41, rankLabel: "", lat: 40.7178, lng: -73.9896, city: "New York" },
+    { id: 21, name: "Superbueno", area: "East Village", dist: "—", visited: false, saved: true, topDrink: "Chilhuacle Sour", myRating: null, tags: ["Latin", "Cocktails"], naRank: 2, worldRank: 12, rankLabel: "#12 · 2025 (World)  ·  #2 · 2025 (NA)", lat: 40.7265, lng: -73.9808, city: "New York" },
     { id: 22, name: "Overstory", area: "Financial Dist", dist: "—", visited: false, saved: true, topDrink: "Rooftop Martini", myRating: null, tags: ["Rooftop", "Upscale"], naRank: 6, worldRank: null, rankLabel: "", lat: 40.7074, lng: -74.0085, city: "New York" },
 ];
 const RANKED_BARS = [
@@ -87,10 +87,10 @@ const RANKED_BARS = [
     { world: 2, na: null, name: "Bar Leone", city: "Hong Kong", addr: "1 Peking Rd, Tsim Sha Tsui, HK", topDrink: "Negroni Leone", orders: 289, badge: "🌍 World #2 · Best Bar Asia", lat: 22.2988, lng: 114.1722 },
     { world: 3, na: null, name: "Sips", city: "Barcelona", addr: "Muntaner 108, 08036 Barcelona", topDrink: "Primordial", orders: 241, badge: "🌍 World #3 · Best Bar Europe", lat: 41.3877, lng: 2.1529 },
     { world: 4, na: null, name: "Tayēr + Elementary", city: "London", addr: "152 Old St, London EC1V 9BW", topDrink: "Seasonal Tasting Set", orders: 198, badge: "🌍 World #4", lat: 51.5265, lng: -0.0874 },
-    { world: null, na: 2, name: "Superbueno", city: "New York", addr: "113 Ave B, New York, NY 10009", topDrink: "Chilhuacle Sour", orders: 187, badge: "NA #2 · Best Bar NE USA", lat: 40.7265, lng: -73.9808 },
+    { world: 12, na: 2, name: "Superbueno", city: "New York", addr: "113 Ave B, New York, NY 10009", topDrink: "Chilhuacle Sour", orders: 187, badge: "🌍 World #12 · NA #2", lat: 40.7265, lng: -73.9808 },
     { world: null, na: 4, name: "Jewel of the South", city: "New Orleans", addr: "1026 St Louis St, New Orleans, LA", topDrink: "Ramos Gin Fizz", orders: 161, badge: "NA #4", lat: 29.9589, lng: -90.0634 },
     { world: 13, na: null, name: "Connaught Bar", city: "London", addr: "Carlos Pl, Mayfair, London W1K 2AL", topDrink: "Connaught Martini", orders: 201, badge: "🌍 World #13", lat: 51.5118, lng: -0.1482 },
-    { world: 14, na: null, name: "Double Chicken Please", city: "New York", addr: "115 Allen St, New York, NY 10002", topDrink: "Fried Chicken Colada", orders: 176, badge: "🌍 World #14", lat: 40.7178, lng: -73.9896 },
+    { world: 41, na: null, name: "Double Chicken Please", city: "New York", addr: "115 Allen St, New York, NY 10002", topDrink: "Fried Chicken Colada", orders: 176, badge: "🌍 World #41", lat: 40.7178, lng: -73.9896 },
     { world: null, na: 6, name: "Overstory", city: "New York", addr: "70 Pine St 64th Fl, New York, NY", topDrink: "Rooftop Martini", orders: 163, badge: "NA #6", lat: 40.7074, lng: -74.0085 },
 ];
 const BAR_TEMPLATE = {
@@ -475,7 +475,7 @@ const CITY_DATA = {
     /* ── USA — Northeast ── */
     "New York": [
         { id: 200, name: "Sip & Guzzle", area: "West Village", tags: ["Whisky", "Highballs"], checkins: 445, trending: "Hot", topDrink: "Japanese Highball", heat: 5, happyHour: null,
-            rankLabel: "#1 · 2025  ·  #39 · 2025  ·  Best New Opening 2025", lat: 40.7335, lng: -74.0041 },
+            rankLabel: "#39 · 2025  ·  Best New Opening 2025", lat: 40.7335, lng: -74.0041 },
         { id: 201, name: "Double Chicken Please", area: "Lower East Side", tags: ["Creative", "Cocktails"], checkins: 432, trending: "Ranked", topDrink: "Fried Chicken Colada", heat: 5, happyHour: null,
             rankLabel: "#41 · 2025  ·  #14 · 2024  ·  #2 · 2023  ·  Best Bar N.America 2023", lat: 40.7178, lng: -73.9896 },
         { id: 202, name: "Superbueno", area: "East Village", tags: ["Latin", "Mexican-American"], checkins: 398, trending: "Ranked", topDrink: "Roasted Corn Sour", heat: 5, happyHour: "Mon–Fri 5–7pm · $10 cocktails",
@@ -493,7 +493,7 @@ const CITY_DATA = {
         { id: 208, name: "Dante", area: "Greenwich Vil.", tags: ["Italian", "Aperitivo"], checkins: 276, trending: "Ranked", topDrink: "Negroni", heat: 4, happyHour: "Mon–Fri 3–5pm · $13 cocktails",
             rankLabel: "#20 · 2024  ·  #29 · 2022", lat: 40.7297, lng: -74.0028 },
         { id: 209, name: "Schmuck", area: "East Village", tags: ["Playful", "Creative"], checkins: 234, trending: "Hot", topDrink: "House Martini", heat: 4, happyHour: "Daily 5–7pm · $12 cocktails",
-            rankLabel: "#4 · 2025  ·  #59 · 2025  ·  NA Best New Opening 2025 (NA)", lat: 40.7276, lng: -73.9832 },
+            rankLabel: null, lat: 40.7276, lng: -73.9832 },
         { id: 210, name: "Dead Rabbit", area: "Financial Dist", tags: ["Irish", "Heritage"], checkins: 254, trending: "Ranked", topDrink: "Irish Coffee", heat: 3, happyHour: "Mon–Fri 11am–5pm",
             rankLabel: "#33 · 2024  ·  #46 · 2022", lat: 40.7037, lng: -74.0128 },
         { id: 211, name: "Maison Premiere", area: "Williamsburg", tags: ["Oyster Bar", "Absinthe"], checkins: 223, trending: "Steady", topDrink: "Absinthe Drip", heat: 3, happyHour: "Daily 4–7pm · $11 cocktails",
@@ -519,18 +519,6 @@ const CITY_DATA = {
         { id: 241, name: "R&D", area: "Old City", tags: ["Creative", "Seasonal"], checkins: 132, trending: "Rising", topDrink: "Rotating menu", heat: 3, happyHour: "Wed–Fri 5–7pm", rankLabel: null, lat: 39.9507, lng: -75.1455 },
     ],
     /* ── USA — South ── */
-    "New Orleans": [
-        { id: 250, name: "Jewel of the South", area: "French Quarter", tags: ["Heritage", "Classic"], checkins: 376, trending: "Ranked", topDrink: "Ramos Gin Fizz", heat: 5, happyHour: null,
-            rankLabel: "#44 · 2025  ·  #6 · 2024  ·  #34 · 2024", lat: 29.9589, lng: -90.0634 },
-        { id: 251, name: "Cure", area: "Freret St", tags: ["Neighbourhood", "Gin"], checkins: 243, trending: "Ranked", topDrink: "Pimm's Cup", heat: 4, happyHour: "Tue–Fri 5–7pm · $8 cocktails",
-            rankLabel: "#47 · 2024", lat: 29.9397, lng: -90.1078 },
-        { id: 252, name: "Bar Marilou", area: "Marigny", tags: ["Hotel", "Elegant"], checkins: 198, trending: "Hot", topDrink: "Champagne Cocktail", heat: 4, happyHour: "Daily 5–7pm · $12 cocktails", rankLabel: null, lat: 29.9621, lng: -90.0572 },
-    ],
-    "Miami": [
-        { id: 260, name: "Café La Trova", area: "Little Havana", tags: ["Cuban", "Heritage"], checkins: 312, trending: "Ranked", topDrink: "Mojito Royale", heat: 5, happyHour: "Mon–Fri 4–7pm · $10 cocktails",
-            rankLabel: "#82 · 2025  ·  #13 · 2024", lat: 25.7661, lng: -80.2346 },
-        { id: 261, name: "The Broken Shaker", area: "Mid Beach", tags: ["Poolside", "Creative"], checkins: 267, trending: "Hot", topDrink: "Cucumber Gimlet", heat: 4, happyHour: "Daily 5–7pm · $12 cocktails", rankLabel: null, lat: 25.8084, lng: -80.1296 },
-    ],
     "Nashville": [
         { id: 270, name: "The Patterson House", area: "Midtown", tags: ["Speakeasy", "Classics"], checkins: 198, trending: "Hot", topDrink: "Old Fashioned", heat: 4, happyHour: "Mon–Fri 5–7pm · $9 cocktails", rankLabel: null, lat: 36.1512, lng: -86.7913 },
         { id: 271, name: "Attaboy Nashville", area: "5 Points", tags: ["No menu", "Creative"], checkins: 154, trending: "Rising", topDrink: "Bartender's choice", heat: 3, happyHour: null, rankLabel: null, lat: 36.1762, lng: -86.7521 },
@@ -542,7 +530,7 @@ const CITY_DATA = {
     /* ── USA — Midwest ── */
     "Chicago": [
         { id: 290, name: "Kumiko", area: "West Loop", tags: ["Japanese", "Omakase"], checkins: 312, trending: "Ranked", topDrink: "Omakase menu", heat: 5, happyHour: null,
-            rankLabel: "#10 · 2025  ·  #97 · 2025  ·  #19 · 2024", lat: 41.8833, lng: -87.6479 },
+            rankLabel: "#10 · 2025  ·  #19 · 2024", lat: 41.8833, lng: -87.6479 },
         { id: 291, name: "Best Intentions", area: "Wicker Park", tags: ["Neighbourhood", "Fun"], checkins: 245, trending: "Ranked", topDrink: "Wondermint Malted", heat: 4, happyHour: "Daily 5–7pm · $9 drinks",
             rankLabel: "#25 · 2025  ·  #48 · 2024", lat: 41.9086, lng: -87.6797 },
         { id: 292, name: "Meadowlark", area: "West Town", tags: ["Local spirits", "Creative"], checkins: 223, trending: "Ranked", topDrink: "Regional Menu", heat: 4, happyHour: "Mon–Fri 5–7pm · $10 cocktails",
